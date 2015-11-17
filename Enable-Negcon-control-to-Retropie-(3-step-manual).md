@@ -1,11 +1,9 @@
-1) USE RETROPIE-SETUP TO BUILD PCSX-REARMED FROM SOURCE    
-
+1) Use RetroPie-Setup to build pcsx-rearmed from source.
 Use this repo: `https://github.com/phaseIV/pcsx_rearmed.git`  
   
 ***
 
 2) USE THIS CONFIG TO REMAP NEGCON BUTTON VALUES   
-
 (here the neGcon is connected to the raspberry with a Twin USB converter)  
 
 `/opt/retropie/configs/all/retroarch-joypads/TwinUSBJoystick.cfg`
