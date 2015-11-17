@@ -1,3 +1,9 @@
+SET PCSX TO EMULATE A NEGCON DEVICE
+
+***
+
+In RetroArch RGui: Quick Menu -> Core Options -> Pad 1 Type -> negcon
+
 REMAP NEGCON VALUES  
 (the neGcon is connected to retropie with a Twin USB converter)
  
