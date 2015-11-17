@@ -1,8 +1,9 @@
 1) USE RETROPIE-SETUP TO BUILD PCSX-REARMED FROM SOURCE    
 
-`https://github.com/phaseIV/pcsx_rearmed.git`  
+Use this repo: `https://github.com/phaseIV/pcsx_rearmed.git`  
   
-  
+***
+
 2) USE THIS CONFIG TO REMAP NEGCON BUTTON VALUES   
 
 (here the neGcon is connected to the raspberry with a Twin USB converter)  
@@ -34,7 +35,8 @@
 > input_state_slot_decrease_btn = "h0left"  
 > input_r_x_plus_axis = "+0"  
   
-  
+***
+
 3) SET PCSX TO EMULATE A NEGCON DEVICE
 
 In RetroArch RGui do:  
