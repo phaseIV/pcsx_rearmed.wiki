@@ -1,11 +1,12 @@
 SET PCSX TO EMULATE A NEGCON DEVICE
 
-In RetroArch RGui: Quick Menu -> Core Options -> Pad 1 Type -> negcon
+In RetroArch RGui do:
+Quick Menu -> Core Options -> Pad 1 Type -> negcon
 
 ***
 
-REMAP NEGCON VALUES TO LIBRETRO 
-(the neGcon is connected to retropie with a Twin USB converter)
+REMAP NEGCON VALUES FOR LIBRETRO   
+(here the neGcon is connected to retropie with a Twin USB converter)
  
 /opt/retropie/configs/all/retroarch-joypads/TwinUSBJoystick.cfg
 
