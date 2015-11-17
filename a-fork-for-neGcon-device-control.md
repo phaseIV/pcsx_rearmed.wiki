@@ -1,5 +1,5 @@
-REMAP NEGCON VALUES FOR LIBRETRO   
-(here the neGcon is connected to retropie with a Twin USB converter)
+1) REMAP NEGCON VALUES FOR RETROPIE   
+(here the neGcon is connected to the raspberry with a Twin USB converter)
  
 /opt/retropie/configs/all/retroarch-joypads/TwinUSBJoystick.cfg
 
@@ -30,7 +30,7 @@ REMAP NEGCON VALUES FOR LIBRETRO
 
 ***
 
-SET PCSX TO EMULATE A NEGCON DEVICE
+2) SET PCSX TO EMULATE A NEGCON DEVICE
 
 In RetroArch RGui do:
 Quick Menu -> Core Options -> Pad 1 Type -> negcon
