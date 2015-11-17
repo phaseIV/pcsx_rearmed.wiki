@@ -38,9 +38,8 @@ Quick Menu -> Core Options -> Pad 1 Type -> negcon
 
 ***
 
-Tested with a clean RetroPie image (retropie-v3.2.1-rpi2.img)
-
+Tested with a clean RetroPie image .(retropie-v3.2.1-rpi2.img)
 Confirmed working games:  
-> Wipeout  
-> Wipeout 2097  
+Wipeout  
+Wipeout 2097  
 
