@@ -1,7 +1,8 @@
 Welcome to the pcsx_rearmed wiki!
 
 REMAP NEGCON VALUES
-
+(the neGcon is connected to retropie with a Twin USB converter)
+ 
 /opt/retropie/configs/all/retroarch-joypads/TwinUSBJoystick.cfg
 
 input_device = "Twin USB Joystick"  
