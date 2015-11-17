@@ -32,5 +32,14 @@
 
 2) SET PCSX TO EMULATE A NEGCON DEVICE
 
-In RetroArch RGui do:
+In RetroArch RGui do:  
 Quick Menu -> Core Options -> Pad 1 Type -> negcon
+
+***
+
+Tested with a clean RetroPie image (retropie-v3.2.1-rpi2.img)
+
+Confirmed working games:
+Wipeout
+Wipeout 2097
+
