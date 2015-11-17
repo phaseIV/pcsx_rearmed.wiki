@@ -35,9 +35,9 @@ Use this repo: `https://github.com/phaseIV/pcsx_rearmed.git`
   
 ***
 
-3)  SET PCSX TO EMULATE A NEGCON DEVICE
+3)  Set pcsx-reamed to emulate a neGcon device
 
-In RetroArch RGui do:  
+Activate RetroArch RGui during emulation and select:  
 Quick Menu -> Core Options -> Pad 1 Type -> negcon
   
   
