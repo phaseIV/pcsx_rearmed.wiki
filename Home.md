@@ -27,5 +27,4 @@ input_right_btn = "h0right"
 input_state_slot_increase_btn = "h0right"
 input_left_btn = "h0left"
 input_state_slot_decrease_btn = "h0left"
-input_r_x_plus_axis = "+0"
-`
+input_r_x_plus_axis = "+0"`
