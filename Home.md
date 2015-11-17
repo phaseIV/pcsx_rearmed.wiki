@@ -1,3 +1,31 @@
 Welcome to the pcsx_rearmed wiki!
 
-- Issues are enabled now.
+REMAP NEGCON VALUES
+
+/opt/retropie/configs/all/retroarch-joypads/TwinUSBJoystick.cfg
+
+`input_device = "Twin USB Joystick"
+input_driver = "udev"
+input_r_y_plus_axis = "-1"
+input_r_x_minus_axis = "-0"
+input_l1_axis = "-2"
+input_l2_axis = "-2"
+input_start_btn = "9"
+input_exit_emulator_btn = "9"
+input_up_btn = "h0up"
+input_r_y_minus_axis = "+1"
+input_a_btn = "1"
+input_b_btn = "0"
+input_x_btn = "0"
+input_y_btn = "1"
+input_reset_btn = "0"
+input_down_btn = "h0down"
+input_r1_btn = "7"
+input_r2_btn = "7"
+input_r_btn = "7"
+input_right_btn = "h0right"
+input_state_slot_increase_btn = "h0right"
+input_left_btn = "h0left"
+input_state_slot_decrease_btn = "h0left"
+input_r_x_plus_axis = "+0"
+`
