@@ -1,6 +1,6 @@
 1) USE RETROPIE-SETUP TO BUILD PCSX-REARMED FROM SOURCE    
 
-`https://github.com/phaseIV/pcsx_rearmed.wiki.git`  
+`https://github.com/phaseIV/pcsx_rearmed.git`  
   
   
 2) USE THIS CONFIG TO REMAP NEGCON BUTTON VALUES   
