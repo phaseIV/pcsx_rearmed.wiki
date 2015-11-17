@@ -1,10 +1,3 @@
-SET PCSX TO EMULATE A NEGCON DEVICE
-
-In RetroArch RGui do:
-Quick Menu -> Core Options -> Pad 1 Type -> negcon
-
-***
-
 REMAP NEGCON VALUES FOR LIBRETRO   
 (here the neGcon is connected to retropie with a Twin USB converter)
  
@@ -35,3 +28,9 @@ REMAP NEGCON VALUES FOR LIBRETRO
 > input_state_slot_decrease_btn = "h0left"  
 > input_r_x_plus_axis = "+0"  
 
+***
+
+SET PCSX TO EMULATE A NEGCON DEVICE
+
+In RetroArch RGui do:
+Quick Menu -> Core Options -> Pad 1 Type -> negcon
