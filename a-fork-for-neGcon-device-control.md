@@ -1,7 +1,8 @@
 1) REMAP NEGCON VALUES FOR RETROPIE   
 
-(here the neGcon is connected to the raspberry with a Twin USB converter)
- /opt/retropie/configs/all/retroarch-joypads/TwinUSBJoystick.cfg
+(here the neGcon is connected to the raspberry with a Twin USB converter)  
+
+`/opt/retropie/configs/all/retroarch-joypads/TwinUSBJoystick.cfg`
 
 > input_device = "Twin USB Joystick"  
 > input_driver = "udev"  
