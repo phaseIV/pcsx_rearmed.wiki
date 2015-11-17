@@ -1,4 +1,6 @@
-1) REMAP NEGCON VALUES FOR RETROPIE   
+1) USE RETROPIE-SETUP TO BUILD PCSX-REARMED FROM THIS GIT SOURCE   
+
+2) USE THIS CONFIG TO REMAP NEGCON BUTTON VALUES   
 
 (here the neGcon is connected to the raspberry with a Twin USB converter)  
 
@@ -31,7 +33,7 @@
 
 ***
 
-2) SET PCSX TO EMULATE A NEGCON DEVICE
+3) SET PCSX TO EMULATE A NEGCON DEVICE
 
 In RetroArch RGui do:  
 Quick Menu -> Core Options -> Pad 1 Type -> negcon
