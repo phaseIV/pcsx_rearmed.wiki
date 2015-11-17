@@ -4,9 +4,9 @@ REMAP NEGCON VALUES
 
 /opt/retropie/configs/all/retroarch-joypads/TwinUSBJoystick.cfg
 
-input_device = "Twin USB Joystick"
-input_driver = "udev"
-input_r_y_plus_axis = "-1"
+input_device = "Twin USB Joystick"  
+input_driver = "udev"  
+input_r_y_plus_axis = "-1"  
 input_r_x_minus_axis = "-0"
 input_l1_axis = "-2"
 input_l2_axis = "-2"
