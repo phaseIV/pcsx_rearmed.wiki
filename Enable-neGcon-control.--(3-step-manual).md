@@ -1,5 +1,6 @@
 1)  Use RetroPie-Setup to build pcsx-rearmed from source.  
-Use this repo: `https://github.com/phaseIV/pcsx_rearmed.git`  
+Edit /home/pi/RetroPie-Setup/scriptmodules/libretrocores/lr-pcsx-rearmed.sh
+and change the git URL to use this repo: `https://github.com/phaseIV/pcsx_rearmed.git`  
   
 ***
 
